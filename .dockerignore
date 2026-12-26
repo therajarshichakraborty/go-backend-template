@@ -1,0 +1,71 @@
+# Git
+.git
+.gitignore
+
+# Documentation
+*.md
+
+# Development files
+.env
+.env.*
+!.env.example
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+go-clean-template
+main
+*.out
+*.prof
+*.mem
+*.cpu
+
+# Test files
+*.test
+coverage.out
+coverage.html
+
+# Temporary files
+*.tmp
+*.log
+tmp/
+
+# Docker
+Dockerfile*
+docker-compose*.yml
+
+# Dependencies
+vendor/
+go.sum.backup
+
+# Air (live reload)
+.air.toml
+
+# Scripts and deployment
+scripts/
+deployments/
+Taskfile.yml
+
+# Archives
+*.tar
+*.tar.gz
+*.zip
+*.rar
