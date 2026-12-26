@@ -4,11 +4,19 @@
 
 **A Docker-first Go API foundation built on Clean Architecture and Domain-Driven Design.**
 
-[![Go](https://img.shields.io/badge/Go-1.24-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Redis](https://img.shields.io/badge/Redis-7-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
-[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docs.docker.com/compose/)
-[![License](https://img.shields.io/badge/License-MIT-2EA44F?style=for-the-badge)](LICENSE)
+<p>
+<a href="https://go.dev/"><img src="assets/icons/go.svg" width="48" height="48" alt="Go 1.24" title="Go 1.24" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://gin-gonic.com/"><img src="assets/icons/gin.svg" width="48" height="48" alt="Gin" title="Gin" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.postgresql.org/"><img src="assets/icons/postgresql.svg" width="48" height="48" alt="PostgreSQL 15" title="PostgreSQL 15" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://redis.io/"><img src="assets/icons/redis.svg" width="48" height="48" alt="Redis 7" title="Redis 7" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://docs.docker.com/compose/"><img src="assets/icons/docker.svg" width="48" height="48" alt="Docker Compose" title="Docker Compose" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="LICENSE"><img src="assets/icons/license.svg" width="48" height="48" alt="MIT License" title="MIT License" /></a>
+</p>
 
 [Quick Start](#quick-start) &nbsp;|&nbsp;
 [Architecture](#architecture) &nbsp;|&nbsp;
@@ -301,6 +309,6 @@ Released under the [MIT License](LICENSE).
 [![GitHub](https://img.shields.io/badge/GitHub-therajarshichakraborty-181717?style=for-the-badge&logo=github)](https://github.com/therajarshichakraborty)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel)](https://rajarshis-portfolio.vercel.app)
 
-Based on the original template by [Md. Erfanul Islam Bhuiyan](https://github.com/erfanul007).
+Based on the original template by Rajarshi Chakraborty
 
 </div>
